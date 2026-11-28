@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-11-11T00:59:47.188Z",
-    "totalScraped": 291,
-    "totalNew": 101,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "LandingJobs",
-      "Upwork",
-      "Guru",
-      "Otta"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-11T07:41:16.404Z",
     "totalScraped": 20,
     "totalNew": 0,
@@ -1731,5 +1710,13 @@
       "JustRemote"
     ],
     "notified": true
+  },
+  {
+    "scanDate": "2026-11-28T21:32:27.593Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
+    "notified": false
   }
 ]
