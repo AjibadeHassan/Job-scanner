@@ -1,34 +1,34 @@
 {
   "RemoteOK": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 100
   },
   "Remotive": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
-    "jobsFound": 15
+    "lastScraped": "2026-12-02T15:26:50.041Z",
+    "jobsFound": 16
   },
   "HackerNews": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 40
   },
   "Arbeitnow": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
-    "jobsFound": 37
+    "lastScraped": "2026-12-02T15:26:50.041Z",
+    "jobsFound": 26
   },
   "WeWorkRemotely": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 50
   },
   "WeWorkRemotely-Dev": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 25
   },
   "WeWorkRemotely-Frontend": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 30
   },
   "WeWorkRemotely-FullStack": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 30
   },
   "Upwork-Python": {
@@ -44,7 +44,7 @@
     "jobsFound": 0
   },
   "Otta": {
-    "lastScraped": "2026-11-29T19:55:56.080Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 0
   },
   "Remote.co": {
@@ -60,7 +60,7 @@
     "jobsFound": 0
   },
   "Freelancer": {
-    "lastScraped": "2026-12-01T01:04:09.370Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 20
   },
   "PythonJobs": {
@@ -84,7 +84,7 @@
     "jobsFound": 0
   },
   "Upwork-AI": {
-    "lastScraped": "2026-11-29T19:55:56.080Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 0
   },
   "Wellfound": {
@@ -96,7 +96,7 @@
     "jobsFound": 0
   },
   "LandingJobs": {
-    "lastScraped": "2026-11-29T19:55:56.080Z",
+    "lastScraped": "2026-12-02T15:26:50.041Z",
     "jobsFound": 0
   },
   "RemotePeople": {
