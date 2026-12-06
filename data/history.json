@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-11-15T21:28:27.554Z",
-    "totalScraped": 20,
-    "totalNew": 2,
-    "totalMatched": 1,
-    "sourcesUsed": [
-      "WeWorkRemotely-DevOps",
-      "DailyRemote",
-      "EuropeRemote",
-      "Upwork-Python"
-    ],
-    "notified": true
-  },
-  {
-    "scanDate": "2026-11-16T01:34:35.643Z",
-    "totalScraped": 0,
-    "totalNew": 0,
-    "totalMatched": 0,
-    "sourcesUsed": [],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-16T09:00:05.940Z",
     "totalScraped": 40,
     "totalNew": 34,
@@ -1765,5 +1744,31 @@
     "totalMatched": 0,
     "sourcesUsed": [],
     "notified": false
+  },
+  {
+    "scanDate": "2026-12-06T09:53:54.983Z",
+    "totalScraped": 20,
+    "totalNew": 20,
+    "totalMatched": 3,
+    "sourcesUsed": [
+      "Upwork-Node",
+      "RemotePeople",
+      "LandingJobs",
+      "Freelancer"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-06T09:53:54.983Z",
+    "totalScraped": 20,
+    "totalNew": 20,
+    "totalMatched": 3,
+    "sourcesUsed": [
+      "Upwork-Node",
+      "RemotePeople",
+      "LandingJobs",
+      "Freelancer"
+    ],
+    "notified": true
   }
 ]
