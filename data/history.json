@@ -10,19 +10,6 @@
       "WeWorkRemotely-DevOps",
       "DailyRemote"
     ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-17T02:46:21.898Z",
-    "totalScraped": 20,
-    "totalNew": 14,
-    "totalMatched": 5,
-    "sourcesUsed": [
-      "Upwork-Python",
-      "EuropeRemote",
-      "WeWorkRemotely-DevOps",
-      "DailyRemote"
-    ],
     "notified": true
   },
   {
@@ -1770,5 +1757,13 @@
       "Upwork-AI"
     ],
     "notified": true
+  },
+  {
+    "scanDate": "2026-12-07T09:36:17.709Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
+    "notified": false
   }
 ]
