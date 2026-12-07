@@ -1,1073 +1,5 @@
 [
   {
-    "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde",
-    "title": "Associate Forward Deployed Engineer",
-    "company": "Databricks",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil",
-    "title": "Junior Software Engineer",
-    "company": "Sezzle",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops",
-    "title": "Sales Engineer, DevOps",
-    "company": "Keeper Security",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina",
-    "title": "Junior Software Engineer",
-    "company": "Sezzle",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/keeper-security-rfp-administrator",
-    "title": "RFP Administrator",
-    "company": "Keeper Security",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-site-reliability-engineer",
-    "title": "Senior Site Reliability Engineer",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-renewals-account-manager",
-    "title": "Senior Renewals Account Manager",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos",
-    "title": "IT Systems Engineer, Client Platform Engineer, macOS",
-    "company": "Anthropic",
-    "firstSeen": "2026-12-04T09:29:30.217Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/cribl-professional-services-consultant",
-    "title": "Professional Services Consultant",
-    "company": "Cribl",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-manager-partner-programs",
-    "title": "Senior Manager, Partner Programs",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-engineering-program-manager",
-    "title": "Engineering Program Manager",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
-    "title": "QA Analyst, Console",
-    "company": "Keeper Security",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal",
-    "title": "Senior Sales Engineer - SoCal",
-    "company": "Datadog",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos",
-    "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
-    "company": "Anthropic",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability",
-    "title": "Senior Engineering Manager, Site Reliability",
-    "company": "Upstart",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-emea-partner-alliances-lead",
-    "title": "EMEA Partner &amp; Alliances Lead",
-    "company": "LaunchDarkly",
-    "firstSeen": "2026-12-04T09:29:30.218Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-    "title": "Senior Civil/Structural Forensic Engineer",
-    "company": "J.S. Held LLC",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
-    "title": "Technical Project Manager, Commercial Integrations",
-    "company": "QIMA",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
-    "title": "Underground Transmission Engineer - U.S. Remote",
-    "company": "AECOM",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
-    "title": "Director, Sales - Retail Analytics/Retail Media",
-    "company": "NielsenIQ",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-applied-scientist-one-1138515",
-    "title": "Applied Scientist",
-    "company": "ONE",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
-    "title": "Product Partnerships Manager",
-    "company": "ONE",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511",
-    "title": "Commercial Account Executive - France",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510",
-    "title": "Marketing Manager, Startup and Ecosystem",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-capture-manager-us-law-enforcement-trm-labs-1138509",
-    "title": "Capture Manager, US Law Enforcement",
-    "company": "TRM Labs",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508",
-    "title": "Head of Integrated Marketing",
-    "company": "ONE",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-central-oscilar-1138506",
-    "title": "Strategic Account Executive (Central)",
-    "company": "Oscilar",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-    "title": "Partnerships Operations Associate",
-    "company": "TRM Labs",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-engagement-manager-amer-clickhouse-1138503",
-    "title": "Engagement Manager - AMER",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-strategic-compensation-total-rewards-analyst-tailscale-1138502",
-    "title": "Strategic Compensation & Total Rewards Analyst",
-    "company": "Tailscale",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-strategic-events-manager-abnormal-1138501",
-    "title": "Senior Strategic Events Manager",
-    "company": "Abnormal",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
-    "title": "Software Development Engineer 3",
-    "company": "Twilio",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498",
-    "title": "Senior Mainframe Systems Programmer - Network",
-    "company": "Ensono",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-    "title": "AI Marketer",
-    "company": "Sermo",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
-    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-    "company": "Grafana Labs",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-    "title": "Staff Software Engineer",
-    "company": "Freenome",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-smb-account-executive-france-remote-grafana-labs-1138493",
-    "title": "SMB Account Executive | France | Remote",
-    "company": "Grafana Labs",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492",
-    "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
-    "company": "Grafana Labs",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
-    "title": "Sales Development Representative, Middle East Market",
-    "company": "Abnormal",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-technical-senior-manager-coalfire-1138489",
-    "title": "Technical Senior Manager",
-    "company": "Coalfire",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-director-total-rewards-people-azul-1138488",
-    "title": "Director, Total Rewards & People",
-    "company": "Azul",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-transformation-and-change-management-consultant-crosslake-technologies-1138487",
-    "title": "Transformation and Change Management Consultant",
-    "company": "Crosslake Technologies",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-planning-manager-spreetail-1138486",
-    "title": "Planning Manager",
-    "company": "Spreetail",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-director-data-strategy-bounteous-1138485",
-    "title": "Director, Data Strategy",
-    "company": "Bounteous",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-sr-accountant-included-health-1138484",
-    "title": "Sr. Accountant",
-    "company": "Included Health",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
-    "title": "Senior iOS Engineer, Core Engagement",
-    "company": "Raya",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-account-executive-1114-lightcast-1138482",
-    "title": "Account Executive - 1114",
-    "company": "Lightcast",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481",
-    "title": "Senior Sales Engineer - Bay Area",
-    "company": "Saviynt",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480",
-    "title": "Senior Sales Engineer - San Francisco, Bay Area",
-    "company": "Saviynt",
-    "firstSeen": "2026-12-04T18:43:16.517Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
-    "title": "Senior Vice President, Client Success & Implementation",
-    "company": "PeopleGrove",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
-    "title": "Freelance AV QC Technician",
-    "company": "Wordbank",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
-    "title": "Growth Marketing Manager",
-    "company": "LiveKit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-japan-elevenlabs-1138473",
-    "title": "Enterprise Account Executive - Japan",
-    "company": "ElevenLabs",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
-    "title": "Manager, Enterprise Sales - Germany",
-    "company": "Zip",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
-    "title": "Engagement Manager - EMEA",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470",
-    "title": "Engagement Manager - APJ",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
-    "title": "Customer Success Manager, Israel",
-    "company": "TRM Labs",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remoteok.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
-    "title": "Commercial Solutions Architect - France",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-    "title": "Tech Lead Full-Stack Rails Engineer",
-    "company": "Mitre Media",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-    "title": "Customer Service Representative",
-    "company": "ShyftOff",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
-    "title": "Senior React Full-stack Developer",
-    "company": "Lemon.io",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/acera/remote-defi-trader-165978",
-    "title": "DeFi Trader",
-    "company": "Acera",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
-    "title": "Staff Data Scientist",
-    "company": "Duck Duck Go",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-character-concept-artist-6-months-ftc-freelance-lively-germany-95636",
-    "title": "Senior Character Concept Artist (6 Months FTC/Freelance) , Lively",
-    "company": "Keywords Intl1",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706",
-    "title": "Senior Java Developer in SaaS Startup",
-    "company": "pathway solutions gmbh",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318",
-    "title": "Senior Content Marketing Manager (m/w/d) – LinkedIn & Video – 100 % Remote",
-    "company": "neoBIM GmbH",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/cube48-ag/senior-odoo-erp-functional-consultant-berlin-25721",
-    "title": "Senior Odoo ERP Functional Consultant (m/w/d)",
-    "company": "cube48 AG",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913",
-    "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
-    "company": "ANGEHEUERT GmbH",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-designer-berlin-168848",
-    "title": "Senior Product Designer",
-    "company": "Cosuno",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/cosuno/sdr-team-lead-general-contractors-berlin-409340",
-    "title": "SDR Team Lead – General Contractors (f/m/d)",
-    "company": "Cosuno",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-    "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748",
-    "title": "Website Localization Tester (Tech Marketing) – Website UAT",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-reviewer-website-localization-multiple-languages-168663",
-    "title": "Legal & Policy Reviewer – Website Localization | Multiple Languages",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-tech-marketing-reviewer-website-localization-multiple-languages-346345",
-    "title": "Tech Marketing Reviewer – Website Localization | Multiple Languages",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-    "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-localization-tester-website-uat-276613",
-    "title": "Legal & Policy Localization Tester – Website UAT",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/excelya/remote-senior-medical-monitor-germany-68740",
-    "title": "Senior Medical Monitor",
-    "company": "Excelya",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/evolve-digital-gmbh/senior-e-commerce-manager-cro-funnel-marketing-manager-remote-441136",
-    "title": "Senior E-Commerce Manager CRO & Funnel Marketing Manager (m/w/d) · Remote",
-    "company": "Evolve Digital GmbH",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784",
-    "title": "(Senior) Product Designer (m/f/d)",
-    "company": "1KOMMA5˚",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.com/jobs/companies/gethr/senior-capture-manager-defence-technology-berlin-102189",
-    "title": "Senior Capture Manager – Defence Technology (m/f/d)",
-    "company": "GETHR",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-character-concept-artist-6-months-ftc-freelance-lively-france-108987",
-    "title": "Senior Character Concept Artist (6 Months FTC/Freelance) , Lively",
-    "company": "Keywords Intl1",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-    "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-    "company": "Intetics 2",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
-    "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
-    "company": "LILT (Production)",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
-    "title": "Quality Platform Lead",
-    "company": "Vio",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-workforce-planning-expert-288669",
-    "title": "Workforce Planning Expert",
-    "company": "Vio",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/gravity-global-account-manager",
-    "title": "Account Manager",
-    "company": "Gravity Global",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-compliance-program-manager",
-    "title": "Compliance Program Manager",
-    "company": "Dropbox",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1",
-    "title": "Customer Advocacy Associate II",
-    "company": "Affirm",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-qualitative-product-researcher-ads",
-    "title": "Sr. Staff Qualitative Product Researcher, Ads",
-    "company": "Pinterest",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments",
-    "title": "Senior Software Engineer, Payments",
-    "company": "Airbnb",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
-    "title": "Sr Software Engineer, EPD Ads",
-    "company": "Pinterest",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii",
-    "title": "Customer Advocacy Associate II",
-    "company": "Affirm",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby",
-    "title": "BackendEngineer, Source Code: Repository Services",
-    "company": "GitLab",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby",
-    "title": "Backend Engineer, Source Code: Repository Services",
-    "company": "GitLab",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-technical-account-manager",
-    "title": "Senior Technical Account Manager",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-staff-site-reliability-engineer",
-    "title": "Senior Staff Site Reliability Engineer",
-    "company": "Ping Identity",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/talkspace-consultant-engagement-manager",
-    "title": "Consultant Engagement Manager",
-    "company": "Talkspace",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/wrike-strategic-client-architect-1",
-    "title": "Strategic Client Architect",
-    "company": "Wrike",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/talkspace-consultant-ae",
-    "title": "Consultant AE",
-    "company": "Talkspace",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-ireland-remote",
-    "title": "People Technology Analyst | Ireland| Remote",
-    "company": "Grafana Labs",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/wrike-strategic-client-architect",
-    "title": "Strategic Client Architect",
-    "company": "Wrike",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-devops-engineer",
-    "title": "Sr DevOps Engineer",
-    "company": "BeyondTrust",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-germany-remote",
-    "title": "People Technology Analyst | Germany | Remote",
-    "company": "Grafana Labs",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-director-corporate-fp-a",
-    "title": "Director, Corporate FP&amp;A",
-    "company": "BeyondTrust",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida",
-    "title": "Engineering Manager, Quality",
-    "company": "OfferUp",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/twilio-phone-number-specialist-1-1",
-    "title": "Phone Number specialist 1",
-    "company": "Twilio",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/datadog-senior-partner-manager-channels-central-emea",
-    "title": "Senior Partner Manager - Channels",
-    "company": "Datadog",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia",
-    "title": "Junior Software Engineer",
-    "company": "Sezzle",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/twilio-phone-number-specialist-1",
-    "title": "Phone Number specialist 1",
-    "company": "Twilio",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-chile",
-    "title": "Junior Software Engineer",
-    "company": "Sezzle",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
-    "title": "Forward Deployed Product Manager, Consumer &amp; Retail",
-    "company": "Glean",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/legion-consultant",
-    "title": "Consultant",
-    "company": "Legion",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome-1",
-    "title": "Integration Engineer, Metronome",
-    "company": "Stripe",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
-    "title": "Forward Deployed Product Manager",
-    "company": "Glean",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/descript-senior-campaign-marketing-manager",
-    "title": "Senior Campaign Marketing Manager",
-    "company": "Descript",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/stripe-manager-competitive-programs",
-    "title": "Manager, Competitive Programs",
-    "company": "Stripe",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/celonis-lead-project-manager-public-sector",
-    "title": "Lead Project Manager - Public Sector",
-    "company": "Celonis",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okta-key-accounts-director",
-    "title": "Key Accounts Director",
-    "company": "Okta",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-account-executive-app-dev-apac",
-    "title": "Senior Account Executive App Dev, APAC",
-    "company": "Reddit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
-    "title": "Front End Software Engineer, Consumer Engineering",
-    "company": "Reddit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
-    "title": "Senior Product Designer - Cards &amp; Credit",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/instacart-product-manager-ad-formats",
-    "title": "Product Manager, Ad Formats",
-    "company": "Instacart",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-manager-compliance-governance",
-    "title": "Senior Manager - Compliance Governance",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/instacart-product-counsel",
-    "title": "Product Counsel",
-    "company": "Instacart",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/samsara-director-ai-product-management-gtm",
-    "title": "Director, AI Product Management",
-    "company": "Samsara",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality",
-    "title": "Solutions Architect - Retail, Travel &amp; Hospitality",
-    "company": "Databricks",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer",
-    "title": "Forward Deployed Engineer",
-    "company": "Databricks",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer",
-    "title": "IT Systems Engineer, Mobile Client Platform Engineer",
-    "company": "Anthropic",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/samsara-digital-transformation-consultant-ism-esm",
-    "title": "Digital Transformation Consultant",
-    "company": "Samsara",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant",
-    "title": "Prime Operations Assistant",
-    "company": "Coinbase",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-m-a",
-    "title": "IT Systems Engineer, M&amp;A",
-    "company": "Anthropic",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
-    "title": "Principal Product Manager",
-    "company": "Zscaler",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/sitetracker-vp-head-of-devsecops",
-    "title": "VP, Head of DevSecOps",
-    "company": "Sitetracker",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/hazelcast-sales-development-representative-apac",
-    "title": "Sales Development Representative, APAC",
-    "company": "Hazelcast",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/hazelcast-sales-engineer-uk",
-    "title": "Sales Engineer",
-    "company": "Hazelcast",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer",
-    "title": "Managing Editor",
-    "company": "WeVote",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
-    "title": "Data Platform Architect",
-    "company": "ProArch",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
-    "title": "Business System Analyst",
-    "company": "ProArch",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-    "title": "Software Engineer Interviewer",
-    "company": "Karat",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required",
-    "title": "Web Applications Programmer II",
-    "company": "Golden 1 Credit Union",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
-    "title": "Cryptography Specialist for AI lab",
-    "company": "Toptal",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
-    "title": "Senior Software Engineer",
-    "company": "DRFIRST COM INC",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
-    "title": "ML Inference Engineer – Terminal-Bench Task Designer",
-    "company": "Toptal",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director",
-    "title": "Senior Learning &amp; Development Director",
-    "company": "Bybit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
-    "title": "Senior Compliance Manager, Tokenized Securities Venue",
-    "company": "OKX",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer",
-    "title": "Principal Security Operation Engineer",
-    "company": "Bybit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead",
-    "title": "Payment BD Lead",
-    "company": "Bybit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager",
-    "title": "Governance Intern / Business Manager",
-    "company": "Bybit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
-    "title": "Senior Compliance Manager, Derivatives Trade Reporting",
-    "company": "OKX",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
-    "title": "Senior Compliance Analyst",
-    "company": "OKX",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/bybit-employee-experience-director",
-    "title": "Employee Experience Director",
-    "company": "Bybit",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okx-community-manager",
-    "title": "Community Manager",
-    "company": "OKX",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance",
-    "title": "Head of Marketing Compliance",
-    "company": "OKX",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer",
-    "title": "Data Platform Engineer",
-    "company": "Climavision",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
-    "title": "Senior Full Stack Product Engineer",
-    "company": "Localize",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
-    "title": "Senior .NET Developer",
-    "company": "Lemon.io",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer",
-    "title": "Langfuse - Product Designer",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem",
-    "title": "Senior Software Engineer - Data Warehousing &amp; Transformation Ecosystem",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform",
-    "title": "Sr. Software Engineer - Control Plane Platform",
-    "company": "ClickHouse",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote",
-    "title": "Lead IT Systems Engineer - REMOTE",
-    "company": "Reflect Health",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer",
-    "title": "Principal Cyber Security Engineer",
-    "company": "MANTECH",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst",
-    "title": "Enterprise Tier 2 Service Ops &amp; Data Analyst",
-    "company": "Shadow Objects",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1",
-    "title": "Machine Learning Engineer 1",
-    "company": "Abnormal",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation",
-    "title": "Staff iOS Engineer, App Foundation",
-    "company": "Airbnb",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference",
-    "title": "Manager, Data Science - Marketplace Intelligence &amp; Forecasting",
-    "company": "Airbnb",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing",
-    "title": "Lead HRBP Sales and Marketing",
-    "company": "Wrike",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing",
-    "title": "Senior Analytics Engineer - Marketing",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time",
-    "title": "Designated Services Engineer",
-    "company": "Everpure",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering",
-    "title": "Director, Analytics Engineering",
-    "company": "GitLab",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories",
-    "title": "Art Director - Stories",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin",
-    "title": "Staff Engineer, Tech Admin",
-    "company": "LaunchDarkly",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer",
-    "title": "Senior IT Systems Engineer",
-    "company": "Salesloft",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
-    "title": "Senior Value Engineer",
-    "company": "Celonis",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager",
-    "title": "Software Development Manager",
-    "company": "BeyondTrust",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
-    "title": "Senior Infrastructure Engineer",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
-    "title": "Senior Full-Stack Engineer",
-    "company": "Mercury",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics",
-    "title": "Data Scientist, Enterprise Analytics",
-    "company": "GitLab",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
-    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail",
-    "title": "Solutions Architect - Retail",
-    "company": "Databricks",
-    "firstSeen": "2026-12-04T18:43:16.518Z"
-  },
-  {
     "url": "https://www.freelancer.com/projects/caricature-cartoons/Long-term-illustrator-redraw-cartoon.html",
     "title": "redraw cartoon memes in our clean vector style ]]>",
     "company": "<![CDATA[Long-term illustrator",
@@ -3262,5 +2194,221 @@
     "title": "Agentic Python Engineer",
     "company": "Evaboot",
     "firstSeen": "2026-12-07T00:57:33.477Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows",
+    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+    "company": "Dropbox",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager",
+    "title": "Technical Account Manager",
+    "company": "Ping Identity",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare",
+    "title": "Director, Sales - Healthcare",
+    "company": "Ping Identity",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation",
+    "title": "Senior Engineer, Security Automation",
+    "company": "Twilio",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access",
+    "title": "Senior Linux Engineer, Privileged Access",
+    "company": "Keeper Security",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations",
+    "title": "Engineering Manager, Dedicated Integrations",
+    "company": "GitLab",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity",
+    "title": "Senior Software Engineer, Identity",
+    "company": "Upstart",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async",
+    "title": "Engineering Manager, Architecture Engineering: Async",
+    "company": "GitLab",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-support-account-manager",
+    "title": "Support Account Manager",
+    "company": "Ping Identity",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Sezzle",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Sezzle",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-sales-executive",
+    "title": "Senior Federal Sales Executive",
+    "company": "Keeper Security",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation",
+    "title": "Senior Client Platform Engineer, Endpoint Platform &amp; Automation",
+    "company": "Dropbox",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures",
+    "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+    "company": "Anthropic",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security",
+    "title": "Security Engineer, Offensive Security",
+    "company": "Anthropic",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer",
+    "title": "Principal Site Reliability Engineer",
+    "company": "Zscaler",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/photo-restoration/Restore-Enhance-Old-Photos.html",
+    "title": "<![CDATA[Restore and Enhance Old Photos]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/react-js/Powered-Travel-Booking-Platform.html",
+    "title": "<![CDATA[AI-Powered Travel Booking Platform]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/data-analysis/Statistical-Analysis-Excel-Expert.html",
+    "title": "<![CDATA[Statistical Analysis and Excel Expert]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social.html",
+    "title": "<![CDATA[Build Brand Trust Through Social Content]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/graphic-design/Print-ready-artwork-from-approved-40855389.html",
+    "title": "large menu board, A4 brochure and large sticker  -- 2]]>",
+    "company": "<![CDATA[Print-ready artwork from approved layouts",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/video-editing/Engaging-Video-Editor-Needed-fix.html",
+    "title": "<![CDATA[Engaging Video Editor Needed]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/google-ads/Wanted-SEO-Search-Google-Ads.html",
+    "title": "SEO, AI Search, Google Ads &amp; OTA Specialist]]>",
+    "company": "<![CDATA[Wanted",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/website-management/Fix-Hacked-Website-Redirects.html",
+    "title": "<![CDATA[Fix Hacked Website Redirects]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/internet-marketing/Sales-Person-for-Small-Business.html",
+    "title": "<![CDATA[Sales Person for Small Business]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/public-speaking/Bilingual-Webinar-Host-Needed.html",
+    "title": "<![CDATA[Bilingual Webinar Host Needed]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/react-js/Build-Premium-Car-Marketplace.html",
+    "title": "<![CDATA[Build Premium AI Car Marketplace]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Fold-Company-Brochure-Design.html",
+    "title": "<![CDATA[Modern A4 Bi-Fold Company Brochure Design for AQM Oilfield]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/nextjs/Build-Real-Estate-Platform.html",
+    "title": "<![CDATA[Build AI Real Estate Platform]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Bold-YouTube-Thumbnail-Design-40855375.html",
+    "title": "<![CDATA[Bold YouTube Thumbnail Design]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/furniture-design/Maximize-Gaming-Room-Layout.html",
+    "title": "<![CDATA[Maximize My Gaming Room Layout]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/branding/Modern-Abstract-Logo-for-Charity.html",
+    "title": "<![CDATA[Modern Abstract Logo for Charity Consultant]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/insurance/Trucking-Insurance-Sales-Closers.html",
+    "title": "<![CDATA[Trucking Insurance Sales Closers]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/user-interface-ia/Mobile-Information-Management-App.html",
+    "title": "<![CDATA[Mobile Information Management App]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/keyword-research/Find-Low-Competition-SEO-Content.html",
+    "title": "<![CDATA[Find Low-Competition SEO Content Gaps for Swissmath.ch]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
+  },
+  {
+    "url": "https://www.freelancer.com/projects/mechanical-engineering/Residential-MEP-AutoCAD-Layout-Design.html",
+    "title": "<![CDATA[Residential MEP AutoCAD Layout Design]]>",
+    "company": "Unknown",
+    "firstSeen": "2026-12-07T23:35:35.888Z"
   }
 ]
