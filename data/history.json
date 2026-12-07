@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-11-16T19:29:43.861Z",
-    "totalScraped": 298,
-    "totalNew": 105,
-    "totalMatched": 21,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "LandingJobs",
-      "Upwork",
-      "Guru",
-      "Otta"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-16T19:29:43.861Z",
-    "totalScraped": 298,
-    "totalNew": 105,
-    "totalMatched": 21,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "LandingJobs",
-      "Upwork",
-      "Guru",
-      "Otta"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-17T02:46:21.898Z",
     "totalScraped": 20,
     "totalNew": 14,
@@ -1768,6 +1726,48 @@
       "Reddit-RemoteJobs",
       "Otta",
       "Reddit-ForHire"
+    ],
+    "notified": true
+  },
+  {
+    "scanDate": "2026-12-07T00:57:33.988Z",
+    "totalScraped": 320,
+    "totalNew": 133,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "PythonJobs",
+      "Guru",
+      "Upwork",
+      "Upwork-AI"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-07T00:57:33.988Z",
+    "totalScraped": 320,
+    "totalNew": 133,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "PythonJobs",
+      "Guru",
+      "Upwork",
+      "Upwork-AI"
     ],
     "notified": true
   }
