@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-11-18T19:59:02.929Z",
-    "totalScraped": 40,
-    "totalNew": 23,
-    "totalMatched": 8,
-    "sourcesUsed": [
-      "JustRemote",
-      "RemotePeople",
-      "Remote.co",
-      "Reddit-ForHire",
-      "Freelancer",
-      "Jobicy",
-      "Wellfound",
-      "Reddit-RemoteJobs",
-      "PythonJobs",
-      "Upwork-Node",
-      "Upwork-AI",
-      "Crossover"
-    ],
-    "notified": true
-  },
-  {
-    "scanDate": "2026-11-19T01:50:22.892Z",
-    "totalScraped": 295,
-    "totalNew": 135,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "LandingJobs",
-      "Guru",
-      "Otta",
-      "Upwork"
-    ],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-19T01:50:22.892Z",
     "totalScraped": 295,
     "totalNew": 135,
@@ -1792,6 +1750,48 @@
       "Upwork",
       "Reddit-RemoteJobs",
       "Upwork-Python"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-10T11:04:22.699Z",
+    "totalScraped": 60,
+    "totalNew": 41,
+    "totalMatched": 19,
+    "sourcesUsed": [
+      "PythonJobs",
+      "Remote.co",
+      "Reddit-ForHire",
+      "Freelancer",
+      "WeWorkRemotely-DevOps",
+      "LandingJobs",
+      "DailyRemote",
+      "RemotePeople",
+      "Upwork-AI",
+      "Guru",
+      "EuropeRemote",
+      "Jobicy"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-10T11:04:22.699Z",
+    "totalScraped": 60,
+    "totalNew": 41,
+    "totalMatched": 19,
+    "sourcesUsed": [
+      "PythonJobs",
+      "Remote.co",
+      "Reddit-ForHire",
+      "Freelancer",
+      "WeWorkRemotely-DevOps",
+      "LandingJobs",
+      "DailyRemote",
+      "RemotePeople",
+      "Upwork-AI",
+      "Guru",
+      "EuropeRemote",
+      "Jobicy"
     ],
     "notified": false
   }
