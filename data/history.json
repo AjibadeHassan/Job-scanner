@@ -1,34 +1,5 @@
 [
   {
-    "scanDate": "2026-11-19T01:50:22.892Z",
-    "totalScraped": 295,
-    "totalNew": 135,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "LandingJobs",
-      "Guru",
-      "Otta",
-      "Upwork"
-    ],
-    "notified": true
-  },
-  {
-    "scanDate": "2026-11-19T09:53:44.661Z",
-    "totalScraped": 0,
-    "totalNew": 0,
-    "totalMatched": 0,
-    "sourcesUsed": [],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-19T18:52:20.618Z",
     "totalScraped": 20,
     "totalNew": 13,
@@ -1792,6 +1763,48 @@
       "Guru",
       "EuropeRemote",
       "Jobicy"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-11T05:18:05.792Z",
+    "totalScraped": 306,
+    "totalNew": 139,
+    "totalMatched": 23,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "JustRemote",
+      "Upwork-Node",
+      "Crossover",
+      "Wellfound"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-11T05:18:05.792Z",
+    "totalScraped": 306,
+    "totalNew": 139,
+    "totalMatched": 23,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "JustRemote",
+      "Upwork-Node",
+      "Crossover",
+      "Wellfound"
     ],
     "notified": false
   }
