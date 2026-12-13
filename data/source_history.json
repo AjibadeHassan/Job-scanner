@@ -1,34 +1,34 @@
 {
   "RemoteOK": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 100
   },
   "Remotive": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 12
   },
   "HackerNews": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 40
   },
   "Arbeitnow": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
-    "jobsFound": 29
+    "lastScraped": "2026-12-13T20:55:23.194Z",
+    "jobsFound": 13
   },
   "WeWorkRemotely": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 50
   },
   "WeWorkRemotely-Dev": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 25
   },
   "WeWorkRemotely-Frontend": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 30
   },
   "WeWorkRemotely-FullStack": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 30
   },
   "Upwork-Python": {
@@ -52,7 +52,7 @@
     "jobsFound": 0
   },
   "Reddit-ForHire": {
-    "lastScraped": "2026-12-11T22:53:09.443Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 0
   },
   "JustRemote": {
@@ -72,7 +72,7 @@
     "jobsFound": 0
   },
   "Crossover": {
-    "lastScraped": "2026-12-11T05:18:04.163Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 0
   },
   "WeWorkRemotely-DevOps": {
@@ -80,7 +80,7 @@
     "jobsFound": 20
   },
   "EuropeRemote": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 0
   },
   "Upwork-AI": {
@@ -100,7 +100,7 @@
     "jobsFound": 0
   },
   "RemotePeople": {
-    "lastScraped": "2026-12-12T12:09:05.055Z",
+    "lastScraped": "2026-12-13T20:55:23.194Z",
     "jobsFound": 0
   },
   "Upwork-Node": {

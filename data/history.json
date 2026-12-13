@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-11-20T18:18:45.892Z",
-    "totalScraped": 0,
-    "totalNew": 0,
-    "totalMatched": 0,
-    "sourcesUsed": [],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-21T00:37:36.386Z",
-    "totalScraped": 20,
-    "totalNew": 6,
-    "totalMatched": 1,
-    "sourcesUsed": [
-      "WeWorkRemotely-DevOps",
-      "EuropeRemote",
-      "Upwork-Python",
-      "DailyRemote"
-    ],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-21T00:37:36.386Z",
     "totalScraped": 20,
     "totalNew": 6,
@@ -1821,6 +1800,48 @@
       "Reddit-RemoteJobs",
       "LandingJobs",
       "Remote.co"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-13T20:55:24.602Z",
+    "totalScraped": 300,
+    "totalNew": 110,
+    "totalMatched": 21,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "EuropeRemote",
+      "Reddit-ForHire",
+      "RemotePeople",
+      "Crossover"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-13T20:55:24.602Z",
+    "totalScraped": 300,
+    "totalNew": 110,
+    "totalMatched": 21,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "EuropeRemote",
+      "Reddit-ForHire",
+      "RemotePeople",
+      "Crossover"
     ],
     "notified": false
   }
