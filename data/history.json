@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-11-21T07:59:07.845Z",
-    "totalScraped": 40,
-    "totalNew": 24,
-    "totalMatched": 4,
-    "sourcesUsed": [
-      "Crossover",
-      "Reddit-ForHire",
-      "JustRemote",
-      "Reddit-RemoteJobs",
-      "Wellfound",
-      "Freelancer",
-      "Upwork-AI",
-      "Remote.co",
-      "Jobicy",
-      "PythonJobs",
-      "RemotePeople",
-      "Upwork-Node"
-    ],
-    "notified": true
-  },
-  {
-    "scanDate": "2026-11-21T16:04:01.688Z",
-    "totalScraped": 291,
-    "totalNew": 192,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Otta",
-      "LandingJobs",
-      "Guru",
-      "Upwork"
-    ],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-21T16:04:01.688Z",
     "totalScraped": 291,
     "totalNew": 192,
@@ -1850,6 +1808,48 @@
       "DailyRemote",
       "Jobicy",
       "Guru"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-15T07:19:55.863Z",
+    "totalScraped": 305,
+    "totalNew": 124,
+    "totalMatched": 18,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Reddit-ForHire",
+      "LandingJobs",
+      "Crossover",
+      "Upwork-AI"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-15T07:19:55.863Z",
+    "totalScraped": 305,
+    "totalNew": 124,
+    "totalMatched": 18,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Reddit-ForHire",
+      "LandingJobs",
+      "Crossover",
+      "Upwork-AI"
     ],
     "notified": false
   }
