@@ -1,18 +1,5 @@
 [
   {
-    "scanDate": "2026-11-23T07:18:37.916Z",
-    "totalScraped": 20,
-    "totalNew": 12,
-    "totalMatched": 2,
-    "sourcesUsed": [
-      "Upwork-Python",
-      "DailyRemote",
-      "WeWorkRemotely-DevOps",
-      "EuropeRemote"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-23T19:50:14.151Z",
     "totalScraped": 309,
     "totalNew": 124,
@@ -1880,6 +1867,14 @@
       "Otta",
       "LandingJobs"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-17T20:57:08.986Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
