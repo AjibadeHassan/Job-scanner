@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-11-23T19:50:14.151Z",
-    "totalScraped": 309,
-    "totalNew": 124,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Crossover",
-      "Reddit-ForHire",
-      "Wellfound",
-      "RemotePeople"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-24T04:36:35.009Z",
     "totalScraped": 40,
     "totalNew": 33,
@@ -1867,6 +1846,14 @@
       "Crossover",
       "Upwork-AI"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-18T06:14:12.855Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
