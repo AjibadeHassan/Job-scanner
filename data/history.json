@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-11-26T02:38:23.669Z",
-    "totalScraped": 316,
-    "totalNew": 174,
-    "totalMatched": 22,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Wellfound",
-      "RemotePeople",
-      "Crossover",
-      "Reddit-ForHire"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-26T02:38:23.669Z",
-    "totalScraped": 316,
-    "totalNew": 174,
-    "totalMatched": 22,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Wellfound",
-      "RemotePeople",
-      "Crossover",
-      "Reddit-ForHire"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-26T11:53:57.062Z",
     "totalScraped": 40,
     "totalNew": 23,
@@ -1839,6 +1797,48 @@
     "totalNew": 0,
     "totalMatched": 0,
     "sourcesUsed": [],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-19T21:53:25.486Z",
+    "totalScraped": 317,
+    "totalNew": 137,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "LandingJobs",
+      "Remote.co",
+      "Upwork-Node",
+      "Otta"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-19T21:53:25.486Z",
+    "totalScraped": 317,
+    "totalNew": 137,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "LandingJobs",
+      "Remote.co",
+      "Upwork-Node",
+      "Otta"
+    ],
     "notified": false
   }
 ]
