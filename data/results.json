@@ -1,16 +1,11 @@
 {
-  "scanDate": "2026-12-19T01:53:59.403Z",
+  "scanDate": "2026-12-19T07:28:04.412Z",
   "totalScraped": 0,
   "totalNew": 0,
   "totalMatched": 0,
-  "sourcesUsed": [
-    "JustRemote",
-    "Crossover",
-    "Upwork-AI",
-    "Reddit-ForHire"
-  ],
-  "sourcesSkipped": 24,
+  "sourcesUsed": [],
+  "sourcesSkipped": 28,
   "jobs": [],
   "notified": false,
-  "aiProvider": "groq"
+  "aiProvider": "none"
 }
