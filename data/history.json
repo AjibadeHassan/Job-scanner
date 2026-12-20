@@ -18,27 +18,6 @@
       "PythonJobs",
       "Remote.co"
     ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-26T11:53:57.062Z",
-    "totalScraped": 40,
-    "totalNew": 23,
-    "totalMatched": 6,
-    "sourcesUsed": [
-      "Upwork",
-      "Reddit-RemoteJobs",
-      "JustRemote",
-      "Jobicy",
-      "Upwork-Node",
-      "Guru",
-      "LandingJobs",
-      "Freelancer",
-      "Otta",
-      "Upwork-AI",
-      "PythonJobs",
-      "Remote.co"
-    ],
     "notified": true
   },
   {
@@ -1839,6 +1818,14 @@
       "Upwork-Node",
       "Otta"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-20T00:28:46.410Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
