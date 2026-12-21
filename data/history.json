@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-11-28T04:31:11.522Z",
-    "totalScraped": 305,
-    "totalNew": 145,
-    "totalMatched": 21,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Crossover",
-      "Reddit-ForHire",
-      "RemotePeople",
-      "Wellfound"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-11-28T04:31:11.522Z",
-    "totalScraped": 305,
-    "totalNew": 145,
-    "totalMatched": 21,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Crossover",
-      "Reddit-ForHire",
-      "RemotePeople",
-      "Wellfound"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-28T13:53:19.827Z",
     "totalScraped": 40,
     "totalNew": 25,
@@ -1803,6 +1761,48 @@
     "totalNew": 0,
     "totalMatched": 0,
     "sourcesUsed": [],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-21T23:27:49.372Z",
+    "totalScraped": 40,
+    "totalNew": 35,
+    "totalMatched": 5,
+    "sourcesUsed": [
+      "RemotePeople",
+      "EuropeRemote",
+      "Guru",
+      "WeWorkRemotely-DevOps",
+      "Upwork",
+      "Wellfound",
+      "Upwork-Python",
+      "DailyRemote",
+      "Freelancer",
+      "Jobicy",
+      "Reddit-RemoteJobs",
+      "PythonJobs"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-21T23:27:49.372Z",
+    "totalScraped": 40,
+    "totalNew": 35,
+    "totalMatched": 5,
+    "sourcesUsed": [
+      "RemotePeople",
+      "EuropeRemote",
+      "Guru",
+      "WeWorkRemotely-DevOps",
+      "Upwork",
+      "Wellfound",
+      "Upwork-Python",
+      "DailyRemote",
+      "Freelancer",
+      "Jobicy",
+      "Reddit-RemoteJobs",
+      "PythonJobs"
+    ],
     "notified": false
   }
 ]
