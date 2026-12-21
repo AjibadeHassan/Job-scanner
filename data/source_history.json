@@ -1,34 +1,34 @@
 {
   "RemoteOK": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 99
   },
   "Remotive": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
-    "jobsFound": 13
+    "lastScraped": "2026-12-21T00:11:59.882Z",
+    "jobsFound": 14
   },
   "HackerNews": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 40
   },
   "Arbeitnow": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
-    "jobsFound": 30
+    "lastScraped": "2026-12-21T00:11:59.882Z",
+    "jobsFound": 19
   },
   "WeWorkRemotely": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 50
   },
   "WeWorkRemotely-Dev": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 25
   },
   "WeWorkRemotely-Frontend": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 30
   },
   "WeWorkRemotely-FullStack": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 30
   },
   "Upwork-Python": {
@@ -44,11 +44,11 @@
     "jobsFound": 0
   },
   "Otta": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 0
   },
   "Remote.co": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 0
   },
   "Reddit-ForHire": {
@@ -96,7 +96,7 @@
     "jobsFound": 0
   },
   "LandingJobs": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 0
   },
   "RemotePeople": {
@@ -104,7 +104,7 @@
     "jobsFound": 0
   },
   "Upwork-Node": {
-    "lastScraped": "2026-12-19T21:53:24.942Z",
+    "lastScraped": "2026-12-21T00:11:59.882Z",
     "jobsFound": 0
   },
   "Reddit-RemoteJobs": {
