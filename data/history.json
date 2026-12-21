@@ -1,18 +1,5 @@
 [
   {
-    "scanDate": "2026-11-27T22:28:58.390Z",
-    "totalScraped": 20,
-    "totalNew": 19,
-    "totalMatched": 2,
-    "sourcesUsed": [
-      "Upwork-Python",
-      "DailyRemote",
-      "EuropeRemote",
-      "WeWorkRemotely-DevOps"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-11-28T04:31:11.522Z",
     "totalScraped": 305,
     "totalNew": 145,
@@ -1808,6 +1795,14 @@
       "Crossover",
       "Upwork-AI"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-21T16:38:32.622Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
