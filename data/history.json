@@ -1,13 +1,5 @@
 [
   {
-    "scanDate": "2026-11-30T01:48:45.141Z",
-    "totalScraped": 0,
-    "totalNew": 0,
-    "totalMatched": 0,
-    "sourcesUsed": [],
-    "notified": false
-  },
-  {
     "scanDate": "2026-11-30T11:04:00.388Z",
     "totalScraped": 20,
     "totalNew": 13,
@@ -1803,6 +1795,14 @@
       "Upwork-AI",
       "JustRemote"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-23T21:50:00.161Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
