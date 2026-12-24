@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-12-01T01:04:10.433Z",
-    "totalScraped": 347,
-    "totalNew": 176,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "JustRemote",
-      "Remote.co",
-      "Reddit-ForHire",
-      "Freelancer"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-12-01T01:04:10.433Z",
-    "totalScraped": 347,
-    "totalNew": 176,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "JustRemote",
-      "Remote.co",
-      "Reddit-ForHire",
-      "Freelancer"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-12-01T18:37:54.444Z",
     "totalScraped": 20,
     "totalNew": 5,
@@ -1818,6 +1776,48 @@
       "Upwork-Python",
       "Guru",
       "Reddit-RemoteJobs"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-24T09:51:34.808Z",
+    "totalScraped": 309,
+    "totalNew": 112,
+    "totalMatched": 24,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "LandingJobs",
+      "Otta",
+      "Remote.co",
+      "Upwork-Node"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-24T09:51:34.808Z",
+    "totalScraped": 309,
+    "totalNew": 112,
+    "totalMatched": 24,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "LandingJobs",
+      "Otta",
+      "Remote.co",
+      "Upwork-Node"
     ],
     "notified": false
   }
