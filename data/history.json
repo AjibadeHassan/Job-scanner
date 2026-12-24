@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-12-01T18:37:54.444Z",
-    "totalScraped": 20,
-    "totalNew": 5,
-    "totalMatched": 2,
-    "sourcesUsed": [
-      "Jobicy",
-      "WeWorkRemotely-DevOps",
-      "RemotePeople",
-      "Guru",
-      "DailyRemote",
-      "Crossover",
-      "Reddit-RemoteJobs",
-      "EuropeRemote",
-      "Upwork-Python",
-      "Wellfound",
-      "Upwork",
-      "Upwork-Node"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-12-02T15:26:50.564Z",
     "totalScraped": 337,
     "totalNew": 256,
@@ -1811,6 +1790,14 @@
       "Upwork-AI",
       "JustRemote"
     ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-24T22:29:21.829Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
     "notified": false
   }
 ]
