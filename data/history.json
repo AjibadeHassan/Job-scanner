@@ -18,27 +18,6 @@
       "Upwork",
       "Upwork-Node"
     ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-12-01T18:37:54.444Z",
-    "totalScraped": 20,
-    "totalNew": 5,
-    "totalMatched": 2,
-    "sourcesUsed": [
-      "Jobicy",
-      "WeWorkRemotely-DevOps",
-      "RemotePeople",
-      "Guru",
-      "DailyRemote",
-      "Crossover",
-      "Reddit-RemoteJobs",
-      "EuropeRemote",
-      "Upwork-Python",
-      "Wellfound",
-      "Upwork",
-      "Upwork-Node"
-    ],
     "notified": true
   },
   {
@@ -1818,6 +1797,19 @@
       "Otta",
       "Remote.co",
       "Upwork-Node"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-24T17:01:37.476Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [
+      "Crossover",
+      "Reddit-ForHire",
+      "Upwork-AI",
+      "JustRemote"
     ],
     "notified": false
   }
