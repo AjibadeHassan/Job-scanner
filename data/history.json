@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-12-03T17:50:09.796Z",
-    "totalScraped": 338,
-    "totalNew": 178,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Upwork-Node",
-      "RemotePeople",
-      "Upwork-AI",
-      "PythonJobs"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-12-03T17:50:09.796Z",
-    "totalScraped": 338,
-    "totalNew": 178,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Upwork-Node",
-      "RemotePeople",
-      "Upwork-AI",
-      "PythonJobs"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-12-04T09:29:31.107Z",
     "totalScraped": 20,
     "totalNew": 16,
@@ -1797,6 +1755,48 @@
       "Guru",
       "RemotePeople",
       "Freelancer"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-25T09:54:21.024Z",
+    "totalScraped": 304,
+    "totalNew": 118,
+    "totalMatched": 16,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Remote.co",
+      "LandingJobs",
+      "Otta",
+      "Upwork-Node"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-25T09:54:21.024Z",
+    "totalScraped": 304,
+    "totalNew": 118,
+    "totalMatched": 16,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Remote.co",
+      "LandingJobs",
+      "Otta",
+      "Upwork-Node"
     ],
     "notified": false
   }
