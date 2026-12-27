@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-12-05T19:05:25.492Z",
-    "totalScraped": 334,
-    "totalNew": 173,
-    "totalMatched": 30,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "Upwork",
-      "Guru",
-      "PythonJobs",
-      "Upwork-AI"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-12-06T01:28:51.003Z",
     "totalScraped": 0,
     "totalNew": 0,
@@ -1755,6 +1734,14 @@
   },
   {
     "scanDate": "2026-12-27T00:22:32.700Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-27T06:51:07.482Z",
     "totalScraped": 0,
     "totalNew": 0,
     "totalMatched": 0,
