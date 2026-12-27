@@ -1,26 +1,5 @@
 [
   {
-    "scanDate": "2026-12-06T18:31:57.777Z",
-    "totalScraped": 20,
-    "totalNew": 9,
-    "totalMatched": 1,
-    "sourcesUsed": [
-      "WeWorkRemotely-DevOps",
-      "Crossover",
-      "EuropeRemote",
-      "JustRemote",
-      "DailyRemote",
-      "Jobicy",
-      "Remote.co",
-      "Wellfound",
-      "Upwork-Python",
-      "Reddit-RemoteJobs",
-      "Otta",
-      "Reddit-ForHire"
-    ],
-    "notified": true
-  },
-  {
     "scanDate": "2026-12-07T00:57:33.988Z",
     "totalScraped": 320,
     "totalNew": 133,
@@ -1774,6 +1753,19 @@
       "Otta",
       "Remote.co",
       "LandingJobs"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-27T23:29:40.840Z",
+    "totalScraped": 0,
+    "totalNew": 0,
+    "totalMatched": 0,
+    "sourcesUsed": [
+      "Reddit-ForHire",
+      "JustRemote",
+      "Crossover",
+      "Upwork-AI"
     ],
     "notified": false
   }
