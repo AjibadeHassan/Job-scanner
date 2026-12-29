@@ -1,44 +1,16 @@
 {
-  "scanDate": "2026-12-29T05:56:27.027Z",
-  "totalScraped": 20,
-  "totalNew": 20,
-  "totalMatched": 1,
+  "scanDate": "2026-12-29T14:40:21.339Z",
+  "totalScraped": 0,
+  "totalNew": 0,
+  "totalMatched": 0,
   "sourcesUsed": [
-    "Reddit-ForHire",
-    "LandingJobs",
-    "Wellfound",
-    "Upwork-AI",
-    "DailyRemote",
-    "Upwork",
-    "Otta",
-    "RemotePeople",
-    "Freelancer",
-    "EuropeRemote",
-    "Guru",
-    "Jobicy"
+    "Reddit-RemoteJobs",
+    "Remote.co",
+    "Upwork-Python",
+    "Crossover"
   ],
-  "sourcesSkipped": 12,
-  "jobs": [
-    {
-      "id": "freelancer-12",
-      "title": "<![CDATA[English to Japanese Website Translation]]>",
-      "company": "Unknown",
-      "description": "I need website or app content translated from English into natural, accurate Japanese for Japanese-speaking users worldwide.  The scope includes pages and menu text. Please preserve the original meaning,... (Budget: $250 - $750 USD, Jobs: Content Writing, Editing, English (UK) Translator, English (US) Translator, Japanese Translator, OpenAI, Proofreading, Python, Translation, Website Localization)",
-      "url": "https://www.freelancer.com/projects/content-writing/English-Japanese-Website-Translation.html",
-      "applyUrl": "https://www.freelancer.com/projects/content-writing/English-Japanese-Website-Translation.html",
-      "location": "Remote",
-      "category": "General",
-      "tags": [],
-      "postedAt": "2026-12-29T05:35:10.000Z",
-      "source": "Freelancer",
-      "matchScore": 60,
-      "matchReason": "Matches 1 skills: Python",
-      "experienceFit": "junior-mid",
-      "redFlags": [],
-      "matchMethod": "keyword",
-      "coverLetter": "Dear Unknown Team,\n\nI came across the <![CDATA[English to Japanese Website Translation]]> role at Unknown and it immediately caught my attention. The combination of technologies and the remote-first approach aligns perfectly with how I work best — independently, with ownership, and across the full stack.\n\nI'm a full-stack developer based in Lagos, Nigeria, with hands-on experience in React, Next.js, TypeScript, and Node.js. In my recent work, I built Waste-management and Dev-profile — projects that required deep problem-solving and attention to user experience. I thrive in environments where I can contribute to both the frontend and backend, and I'm particularly drawn to roles that involve building real products used by real people.\n\nI'd welcome the chance to discuss how my experience could contribute to Unknown. Thank you for taking the time to review my application.\n\nBest regards,\nAjibade Hassan"
-    }
-  ],
+  "sourcesSkipped": 24,
+  "jobs": [],
   "notified": false,
   "aiProvider": "groq"
 }
