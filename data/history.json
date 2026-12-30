@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-12-09T06:26:00.211Z",
-    "totalScraped": 40,
-    "totalNew": 36,
-    "totalMatched": 14,
-    "sourcesUsed": [
-      "Remote.co",
-      "JustRemote",
-      "Reddit-ForHire",
-      "LandingJobs",
-      "EuropeRemote",
-      "WeWorkRemotely-DevOps",
-      "Freelancer",
-      "RemotePeople",
-      "Jobicy",
-      "Upwork-Node",
-      "Otta",
-      "DailyRemote"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-12-09T06:26:00.211Z",
-    "totalScraped": 40,
-    "totalNew": 36,
-    "totalMatched": 14,
-    "sourcesUsed": [
-      "Remote.co",
-      "JustRemote",
-      "Reddit-ForHire",
-      "LandingJobs",
-      "EuropeRemote",
-      "WeWorkRemotely-DevOps",
-      "Freelancer",
-      "RemotePeople",
-      "Jobicy",
-      "Upwork-Node",
-      "Otta",
-      "DailyRemote"
-    ],
-    "notified": false
-  },
-  {
     "scanDate": "2026-12-09T22:02:48.443Z",
     "totalScraped": 306,
     "totalNew": 174,
@@ -1741,6 +1699,48 @@
     "totalNew": 0,
     "totalMatched": 0,
     "sourcesUsed": [],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-30T02:26:05.504Z",
+    "totalScraped": 333,
+    "totalNew": 108,
+    "totalMatched": 24,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Upwork-Node",
+      "PythonJobs",
+      "WeWorkRemotely-DevOps",
+      "JustRemote"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-30T02:26:05.504Z",
+    "totalScraped": 333,
+    "totalNew": 108,
+    "totalMatched": 24,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "Upwork-Node",
+      "PythonJobs",
+      "WeWorkRemotely-DevOps",
+      "JustRemote"
+    ],
     "notified": false
   }
 ]
