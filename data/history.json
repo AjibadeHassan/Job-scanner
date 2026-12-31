@@ -1,47 +1,5 @@
 [
   {
-    "scanDate": "2026-12-11T05:18:05.792Z",
-    "totalScraped": 306,
-    "totalNew": 139,
-    "totalMatched": 23,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "JustRemote",
-      "Upwork-Node",
-      "Crossover",
-      "Wellfound"
-    ],
-    "notified": false
-  },
-  {
-    "scanDate": "2026-12-11T05:18:05.792Z",
-    "totalScraped": 306,
-    "totalNew": 139,
-    "totalMatched": 23,
-    "sourcesUsed": [
-      "RemoteOK",
-      "Remotive",
-      "HackerNews",
-      "Arbeitnow",
-      "WeWorkRemotely",
-      "WeWorkRemotely-Dev",
-      "WeWorkRemotely-Frontend",
-      "WeWorkRemotely-FullStack",
-      "JustRemote",
-      "Upwork-Node",
-      "Crossover",
-      "Wellfound"
-    ],
-    "notified": false
-  },
-  {
     "scanDate": "2026-12-11T22:53:09.920Z",
     "totalScraped": 20,
     "totalNew": 4,
@@ -1720,6 +1678,48 @@
     "totalNew": 0,
     "totalMatched": 0,
     "sourcesUsed": [],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-31T07:41:29.620Z",
+    "totalScraped": 348,
+    "totalNew": 160,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "WeWorkRemotely-DevOps",
+      "Upwork-Node",
+      "PythonJobs",
+      "JustRemote"
+    ],
+    "notified": false
+  },
+  {
+    "scanDate": "2026-12-31T07:41:29.620Z",
+    "totalScraped": 348,
+    "totalNew": 160,
+    "totalMatched": 30,
+    "sourcesUsed": [
+      "RemoteOK",
+      "Remotive",
+      "HackerNews",
+      "Arbeitnow",
+      "WeWorkRemotely",
+      "WeWorkRemotely-Dev",
+      "WeWorkRemotely-Frontend",
+      "WeWorkRemotely-FullStack",
+      "WeWorkRemotely-DevOps",
+      "Upwork-Node",
+      "PythonJobs",
+      "JustRemote"
+    ],
     "notified": false
   }
 ]
